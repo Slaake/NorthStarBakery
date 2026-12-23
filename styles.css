@@ -296,3 +296,12 @@ footer a:hover {
     align-items: center;
   }
 }
+
+/* Touchstone 4 interaction and validation */
+.favorite-button {margin-top: 1rem;}
+.favorite-button[aria-pressed="true"] {background: #386044;}
+#favorites-section {background:#f4e6d8;padding:1.5rem;border-radius:.8rem;margin-top:1.5rem;}
+#favorites-list {padding-left:1.4rem;}
+.field-error {display:block;color:#a12323;font-size:.9rem;min-height:1.3em;}
+[aria-invalid="true"] {border:2px solid #a12323;}
+#form-status {font-weight:bold;}

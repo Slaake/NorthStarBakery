@@ -1,106 +1,75 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="North Star Bakery, neighborhood breads, pastries and preorder inquiries."
-    />
-    <title>Contact & Preorders | North Star Bakery</title>
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  
-  <body>
-    <a class="skip-link" href="#main-content">Skip to main content</a>
-    <header class="site-header">
-      <div class="header-inner">
-        <div class="brand">
-          <img
-            src="media/bakery-logo_c.png"
-            alt="North Star Bakery logo"
-            width="90"
-          />
-          <div>
-            <strong>North Star Bakery</strong>
-            <p>Baked with care, shared with neighbors.</p>
-          </div>
-        </div>
-        <nav aria-label="Main navigation">
-          <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="products.html">Products</a></li>
-            <li><a href="about.html">About Us</a></li>
-            <li>
-              <a href="contact.html" aria-current="page">Contact & Preorders</a>
-            </li>
-          </ul>
-        </nav>
-      </div>
-    </header>
-    <main id="main-content" class="container">
-      <section class="intro">
-        <p class="eyebrow">Get in touch</p>
-        <h1>Contact and Preorders</h1>
-        <p>
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="North Star Bakery, neighborhood breads, pastries and preorder inquiries." name="description"/>
+<title>Contact &amp; Preorders | North Star Bakery</title>
+<link href="styles.css" rel="stylesheet"/>
+<script defer="True" src="script.js"></script></head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+<div class="header-inner">
+<div class="brand">
+<img alt="North Star Bakery logo" src="media/bakery-logo_c.png" width="90"/>
+<div>
+<strong>North Star Bakery</strong>
+<p>Baked with care, shared with neighbors.</p>
+</div>
+</div>
+<nav aria-label="Main navigation">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="products.html">Products</a></li>
+<li><a href="about.html">About Us</a></li>
+<li>
+<a aria-current="page" href="contact.html">Contact &amp; Preorders</a>
+</li>
+</ul>
+</nav>
+</div>
+</header>
+<main class="container" id="main-content">
+<section class="intro">
+<p class="eyebrow">Get in touch</p>
+<h1>Contact and Preorders</h1>
+<p>
           Tell us what you would like to order or ask a question. This
           demonstration form does not send information until a backend is
           connected.
         </p>
-      </section>
-      <div class="contact-layout">
-        <form action="#" method="get" onsubmit="return false;">
-          <fieldset>
-            <legend>Your Contact Information</legend>
-            <label for="customer-name">Full name</label
-            ><input
-              id="customer-name"
-              name="customer-name"
-              type="text"
-              required
-              minlength="2"
-              autocomplete="name"
-            /><label for="email">Email address</label
-            ><input
-              id="email"
-              name="email"
-              type="email"
-              required
-              autocomplete="email"
-            />
-          </fieldset>
-          <fieldset>
-            <legend>Your Request</legend>
-            <label for="request-type">Request type</label
-            ><select id="request-type" name="request-type" required>
-              <option value="">Choose a request</option>
-              <option value="preorder">Preorder</option>
-              <option value="question">General question</option></select
-            ><label for="pickup-date"
-              >Preferred pickup date (for preorders)</label
-            ><input id="pickup-date" name="pickup-date" type="date" /><label
-              for="items"
-              >Item details</label
-            ><textarea id="items" name="items" rows="4" required></textarea
-            ><label for="allergies">Allergy notes (if applicable)</label
-            ><textarea id="allergies" name="allergies" rows="3"></textarea>
-          </fieldset>
-          <button type="submit">Submit Request</button>
-        </form>
-        <aside class="card">
-          <h2>Location and Hours</h2>
-          <p>
+</section>
+<div class="contact-layout">
+<form action="#" id="contact-form" method="get" novalidate="novalidate">
+<fieldset>
+<legend>Your Contact Information</legend>
+<label for="customer-name">Full name</label><input aria-describedby="customer-name-error" autocomplete="name" id="customer-name" minlength="2" name="customer-name" required="" type="text"/><span aria-live="polite" class="field-error" id="customer-name-error"></span><label for="email">Email address</label><input aria-describedby="email-error" autocomplete="email" id="email" name="email" required="" type="email"/><span aria-live="polite" class="field-error" id="email-error"></span>
+</fieldset>
+<fieldset>
+<legend>Your Request</legend>
+<label for="request-type">Request type</label><select aria-describedby="request-type-error" id="request-type" name="request-type" required="">
+<option value="">Choose a request</option>
+<option value="preorder">Preorder</option>
+<option value="question">General question</option></select><span aria-live="polite" class="field-error" id="request-type-error"></span><label for="pickup-date">Preferred pickup date (for preorders)</label><input id="pickup-date" name="pickup-date" type="date"/><label for="items">Item details</label><textarea aria-describedby="items-error" id="items" name="items" required="" rows="4"></textarea><span aria-live="polite" class="field-error" id="items-error"></span><label for="allergies">Allergy notes (if applicable)</label><textarea id="allergies" name="allergies" rows="3"></textarea>
+</fieldset>
+<button type="submit">Submit Request</button>
+<p aria-live="polite" id="form-status"></p></form>
+<aside class="card">
+<h2>Location and Hours</h2>
+<p>
             Address and hours will be confirmed by the bakery. Please contact us
             before making a trip.
           </p>
-        </aside>
-      </div>
-    </main>
-    <footer>
-      <div class="container footer-inner">
-        <p>North Star Bakery | Neighborhood baking, made by hand.</p>
-        <a href="contact.html">Ask about pickup and preorders</a>
-      </div>
-    </footer>
-  </body>
+</aside>
+</div>
+</main>
+<footer>
+<div class="container footer-inner">
+<p>North Star Bakery | Neighborhood baking, made by hand.</p>
+<a href="contact.html">Ask about pickup and preorders</a>
+</div>
+</footer>
+</body>
 </html>
